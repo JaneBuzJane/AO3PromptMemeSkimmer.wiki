@@ -17,6 +17,20 @@ Yes! You can [download a pre-built version](https://github.com/JaneBuzJane/AO3Pr
 
 ## Who can use this tool? 
 Anyone! The tool was built for prompt meme administrators in mind, but people who'd just like to browse the meme more easily can also use it. If you're a prompt meme administrator, it may be worth hosting a public-facing version of the spreadsheet for people to browse. 
+### Hosting a public-facing version
+Since this tool generates a comma-separated values file, the logical train of thought would be to host it on a public Google sheet so that others can browse. I, too, thought this, then realized the most annoying thing about that: if multiple users are viewing a sheet at the same time, then Person B sees whatever Person A is filtering on, and any changes Person B makes affect what Person A sees. 
+
+To get around this, the best method that I found was to embed the spreadsheet in an external website. Of course, with most cloud-based software - Google Sheets included - sorting and filtering options are stripped out of the HTML used to embed the sheet, so it becomes functionally useless. 
+
+Oddly enough, Microsoft Excel Online is the real winner here. It is free with an Outlook email account. When you embed an Excel Online document on your website, users will be able to interact with the embed without affecting anyone else's view. AND they can sort and filter, too! 
+
+[Example:](https://sportsanigirls.moe/#search)
+
+![image](https://user-images.githubusercontent.com/23597622/154610805-3a972d9d-dbdf-41d8-b69f-22d635ddc3f8.png)
+
+**tl;dr** Excel Online with a website embed. You can even use carrd! (You will need the paid version to access embeds, and currently the "Pro Standard" plan - the lowest tier that still includes embeds - is $19 per year.) 
+
+* I actually upgraded to the Pro Plus plan so I could make the spreadsheet iframe mobile responsive. If you're interested in that, let me know!
 
 ## Do I have to use Excel to open this spreadsheet?
 Nope! This program generates a comma-separated values file, which is not exclusive to Excel. You can import this sheet into cloud-based software like Google Sheets or Zoho Sheets without ever opening it in Excel.
