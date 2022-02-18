@@ -12,6 +12,12 @@ Excel (or any .csv editing application) typically has a character limit to sheet
 
 ![image](https://user-images.githubusercontent.com/23597622/154605640-129eb30b-e89b-4f25-835b-d8def7393090.png)
 
+## Summaries in the Summary column are just one huge block.
+This is a limitation of comma-separated value files. They do not allow new line characters (`\n`) to be inserted into the sheet, so summaries will always be one block instead of what you see on the archive.
+
+## Someone entered HTML in their Summary, but it isn't pulled into the spreadsheet. 
+This is intentional! We strip HTML from the Summary and Title fields when we put the values into the .csv file. If folks browsing the spreadsheet would like to see the prompt as the prompter intended, they can use the Prompt URL field to open the prompt on the archive.
+
 ## I don't have Visual Studio, but I still want to use this tool. Can I? 
 Yes! You can [download a pre-built version](https://github.com/JaneBuzJane/AO3PromptMemeSkimmer/wiki/Download-pre-built-version). 
 
