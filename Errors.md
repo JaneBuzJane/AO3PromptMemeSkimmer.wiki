@@ -8,3 +8,6 @@ This is a limitation of comma-separated value files. They do not allow new line 
 
 ## Someone entered HTML in their Summary or Title, but it isn't pulled into the spreadsheet. 
 This is intentional! We strip HTML from the Summary and Title fields when we put the values into the .csv file. If folks browsing the spreadsheet would like to see the prompt as the prompter intended, they can use the Prompt URL field to open the prompt on the archive.
+
+## I allow Dear Creator letters in my meme, but the field is not pulled into the spreadsheet. 
+This is intentional. Since the spreadsheets could be made publicly available anywhere on the internet, we wanted to limit the availability of any information that may be considered personal or identifying. Additionally, Dear Creator letters aren't often used in prompt memes - they're more common in exchanges. If there is interest in adding this feature, it will be considered. 
