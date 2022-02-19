@@ -13,8 +13,9 @@ Welcome to the AO3 Prompt Meme Skimmer wiki!
 
 # Errors
 * [Why do I get a tab name error?](https://github.com/JaneBuzJane/AO3PromptMemeSkimmer/wiki/Errors#why-do-i-get-an-error-when-the-spreadsheet-is-generated-telling-me-the-tab-name-was-invalid)
-* [Summaries are just huge blocks of text?](https://github.com/JaneBuzJane/AO3PromptMemeSkimmer/wiki/Errors#summaries-in-the-summary-column-are-just-one-huge-block)
-* [HTML entered in the Summary or Title fields isn't shown in the sheet?](https://github.com/JaneBuzJane/AO3PromptMemeSkimmer/wiki/Errors#someone-entered-html-in-their-summary-or-title-but-it-isnt-pulled-into-the-spreadsheet)
+* [Summaries are just huge blocks of text.](https://github.com/JaneBuzJane/AO3PromptMemeSkimmer/wiki/Errors#summaries-in-the-summary-column-are-just-one-huge-block)
+* [HTML entered in the Summary or Title fields isn't shown in the sheet.](https://github.com/JaneBuzJane/AO3PromptMemeSkimmer/wiki/Errors#someone-entered-html-in-their-summary-or-title-but-it-isnt-pulled-into-the-spreadsheet)
+* [Dear Creator letter URLs aren't in the spreadsheet.](https://github.com/JaneBuzJane/AO3PromptMemeSkimmer/wiki/Errors#i-allow-dear-creator-letters-in-my-meme-but-the-field-is-not-pulled-into-the-spreadsheet)
 
 # Related Content 
 My userscripts for the AO3 that you may find useful!
